@@ -2,7 +2,7 @@
 
 Promo Desk 是一个 Chrome 扩展。它读取淘宝购物车中已选商品与优惠，比较合单、拆两单和拆三单的预估价格，并支持在淘宝确认订单页逐笔核价。扩展在本机比较价格，订单提交和付款由用户在淘宝操作。
 
-[下载 2.0.9 安装包](https://github.com/luengkawa/promo-desk/releases/download/v2.0.9/Promo-Desk-2.0.9-Live.zip) · [查看发布说明](https://github.com/luengkawa/promo-desk/releases/tag/v2.0.9)
+[下载 2.3.0 安装包](https://github.com/luengkawa/promo-desk/releases/download/v2.3.0/Promo-Desk-2.3.0-Live.zip) · [查看发布说明](https://github.com/luengkawa/promo-desk/releases/tag/v2.3.0)
 
 ## 在 Chrome 中安装
 
@@ -10,6 +10,10 @@ Promo Desk 是一个 Chrome 扩展。它读取淘宝购物车中已选商品与�
 2. 在 Chrome 打开 `chrome://extensions/`，开启右上角的「开发者模式」。
 3. 点击「加载已解压的扩展程序」，选择解压后包含 `manifest.json` 的 `extension` 文件夹。
 4. 登录淘宝、打开购物车并勾选商品，再打开 Promo Desk。可用「一键同步」读取当前账号的优惠，查看合单、两单和三单预估。
+
+## 自动凑单与核价
+
+按满减缺口搜索候选商品，比较含凑单成本的总价。点击「加购并逐笔核价」会复用车内匹配商品或加入新品，新增商品将留在购物车。插件不提交订单、不付款。核价中断后，请保持原试算页，在账号、地址和优惠未变且数据未过期时点击「继续核价」。
 
 ## 展示案例
 
